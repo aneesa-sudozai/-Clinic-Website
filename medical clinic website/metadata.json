@@ -1,0 +1,6 @@
+{
+  "name": "Medical Clinic Website",
+  "description": "A calm, professional, and trustworthy website for a modern medical clinic with scroll animations and appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
